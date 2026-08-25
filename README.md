@@ -7,8 +7,7 @@ Needleman–Wunsch (1970), Hirschberg (1975) and Smith–Waterman (1981) to the 
 heuristics. This repository holds it together with the code and the measurements behind it; section
 numbers below refer to the survey.
 
-> **`survey.pdf` is not here yet.** It is added once the survey has been reviewed; everything else
-> is in place.
+The survey itself is `Survey_Sequence_Alignment_Algorithms.pdf`, at the root of this repository.
 
 Three directories:
 
